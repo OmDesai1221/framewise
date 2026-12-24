@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in Framewise isn't working
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: If the advice was wrong, say what it told you and what was in view.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Framewise
+        2. Point it at ...
+        3. It says ...
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: iPhone model
+      placeholder: e.g. iPhone 12 Pro
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: iOS version
+      placeholder: e.g. 27.2
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Camera
+      options:
+        - Rear
+        - Front
+        - Both
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Framewise version
+      placeholder: e.g. 0.1
+    validations:
+      required: true
