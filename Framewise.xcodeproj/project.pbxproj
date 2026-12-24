@@ -1,0 +1,349 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		06DFCEE8FC2E926387B8207F /* Framewise.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Framewise.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		35E50CEB1C822FC9D08014C2 /* FramewiseTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = FramewiseTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		4D8465C74579EAC936E200C5 /* folder Framewise */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Framewise;
+			sourceTree = "<group>";
+		};
+		BB40B7A1AA9CDB853E6A7823 /* folder FramewiseTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FramewiseTests;
+			sourceTree = "<group>";
+		};
+		5AFA48CD1F7D7F4B5537F142 /* folder docs */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = docs;
+			sourceTree = "<group>";
+		};
+		50A0C24BC240259233E3471D /* main group */ = {
+			isa = PBXGroup;
+			children = (
+				4D8465C74579EAC936E200C5 /* folder Framewise */,
+				BB40B7A1AA9CDB853E6A7823 /* folder FramewiseTests */,
+				5AFA48CD1F7D7F4B5537F142 /* folder docs */,
+				068F80C7519D0528FB08E821 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		068F80C7519D0528FB08E821 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				06DFCEE8FC2E926387B8207F /* Framewise.app */,
+				35E50CEB1C822FC9D08014C2 /* FramewiseTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		44AF66940DCB55717F0F50B5 /* app Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFA7CE9DEB84785D2DD548F2 /* app Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BDD4104D048EC05EE318D41 /* app Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4E02D8C8A0118980A1682C76 /* tests Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0F807D3BA7014161D9A26603 /* tests Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7F0363EAEF2ABAFB6641F46 /* tests Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2411F8913E04BA636DF12DC2 /* Framewise */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9AD1DAE2A7EEB9A869A85386;
+			buildPhases = (
+				44AF66940DCB55717F0F50B5 /* app Sources */,
+				EFA7CE9DEB84785D2DD548F2 /* app Frameworks */,
+				4BDD4104D048EC05EE318D41 /* app Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4D8465C74579EAC936E200C5 /* folder Framewise */,
+			);
+			name = Framewise;
+			productName = Framewise;
+			productReference = 06DFCEE8FC2E926387B8207F;
+			productType = "com.apple.product-type.application";
+		};
+		DB023B1B94FCF45D8CAB3A27 /* FramewiseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCF764DE3DCF75C22B6BE463;
+			buildPhases = (
+				4E02D8C8A0118980A1682C76 /* tests Sources */,
+				0F807D3BA7014161D9A26603 /* tests Frameworks */,
+				E7F0363EAEF2ABAFB6641F46 /* tests Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				39CEC88C071B6573C87977D3 /* test dependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BB40B7A1AA9CDB853E6A7823 /* folder FramewiseTests */,
+			);
+			name = FramewiseTests;
+			productName = FramewiseTests;
+			productReference = 35E50CEB1C822FC9D08014C2;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		39CEC88C071B6573C87977D3 /* test dependency */ = {
+			isa = PBXTargetDependency;
+			target = 2411F8913E04BA636DF12DC2;
+			targetProxy = 6A5020CC953ADD1B7D056F14;
+		};
+		6A5020CC953ADD1B7D056F14 /* test proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = 2411F8913E04BA636DF12DC2;
+			remoteInfo = Framewise;
+		};
+		46F86FAA6BBF9AC94A7E4595 /* project */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2411F8913E04BA636DF12DC2 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					DB023B1B94FCF45D8CAB3A27 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 2411F8913E04BA636DF12DC2;
+					};
+				};
+			};
+			buildConfigurationList = 4CE1A76D33FA6431D72FD52E;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 50A0C24BC240259233E3471D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 068F80C7519D0528FB08E821;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2411F8913E04BA636DF12DC2 /* Framewise */,
+				DB023B1B94FCF45D8CAB3A27 /* FramewiseTests */,
+			);
+		};
+		4A82E8A0F3530FA707F49670 /* project Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A0FDD1B8F0357F6959505AB /* project Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4CE1A76D33FA6431D72FD52E /* project configs */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A82E8A0F3530FA707F49670 /* project Debug */,
+				1A0FDD1B8F0357F6959505AB /* project Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7A1CD5152199C61FAD311091 /* app Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Framewise;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Framewise shows the live camera, analyses it on this iPhone to guide your framing, and takes photos. Nothing is uploaded.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Framewise adds a copy of a photo to your library when you ask it to. It can't see your other photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omdesai.framewise;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D3EB0F3C7CA04E5C6C1F8543 /* app Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Framewise;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Framewise shows the live camera, analyses it on this iPhone to guide your framing, and takes photos. Nothing is uploaded.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Framewise adds a copy of a photo to your library when you ask it to. It can't see your other photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omdesai.framewise;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		9AD1DAE2A7EEB9A869A85386 /* app configs */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A1CD5152199C61FAD311091 /* app Debug */,
+				D3EB0F3C7CA04E5C6C1F8543 /* app Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		72D5041D00BF232DCBB1DEFB /* tests Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omdesai.framewise.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Framewise.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Framewise";
+			};
+			name = Debug;
+		};
+		71A8E638505EFB9C4948158B /* tests Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omdesai.framewise.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Framewise.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Framewise";
+			};
+			name = Release;
+		};
+		DCF764DE3DCF75C22B6BE463 /* tests configs */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72D5041D00BF232DCBB1DEFB /* tests Debug */,
+				71A8E638505EFB9C4948158B /* tests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* project */;
+}
